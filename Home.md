@@ -8,3 +8,4 @@ This will be the place for documentation. Currently it just starts to evolve.
 * extend rfc2217 server to support hidserial
 * possibly get dtm0660 and do3122 testable
 * make a proper list of supported DMMs with its state
+* add github build actions
