@@ -2,9 +2,8 @@
 This will be the place for documentation. Currently it just starts to evolve.
 
 ## Next steps
-* cleanup and extend dmm config dialog. especialy new rfc2217 ports and prepartion for sigrok config
+* cleanup and extend dmm config dialog. especialy new rfc2217 ports and for sigrok config
 * extend rfc2217 server to support hidserial
 * possibly get dtm0660 and do3122 testable
 * make a proper list of supported DMMs with its state
-* sigrok port interface
 * make release 1.0.0 :-)
