@@ -10,3 +10,6 @@ This will be the place for documentation. Currently it just starts to evolve.
 * github Windows workflow
 * multiple instances that can communicate with each other 
 * make release 1.0.0 :-)
+
+Post 1.0.0 pland
+* use qchart
